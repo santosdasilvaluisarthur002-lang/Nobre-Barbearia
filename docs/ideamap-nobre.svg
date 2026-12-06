@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" role="img" aria-labelledby="t d">
+<title id="t">IdeaMap — Nobre Barbearia</title><desc id="d">Mapa de ideação com hipótese de problema, envolvidos, fluxo atual, causas, funcionalidades e validação.</desc>
+<defs><style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#243047}.title{font-size:38px;font-weight:700}.subtitle{font-size:22px;fill:#566174}.band{font-size:24px;font-weight:700;fill:#fff}.head{font-size:21px;font-weight:700}.body{font-size:18px}.note{font-size:16px;font-style:italic}
+</style></defs>
+<rect width="1400" height="980" fill="#f7f8fa"/>
+<text x="700" y="65" text-anchor="middle" class="title">NOBRE BARBEARIA</text>
+<text x="700" y="103" text-anchor="middle" class="subtitle">IDEAÇÃO E DESCOBERTA DO PROBLEMA · Aplicação Web de Agendamento</text>
+<rect x="60" y="135" width="1280" height="60" rx="14" fill="#202d47"/>
+<text x="700" y="174" text-anchor="middle" class="band">FASE 1 — IDEAÇÃO E DESCOBERTA</text>
+
+<rect x="60" y="225" width="625" height="190" rx="16" fill="#fde9e6" stroke="#d8897f" stroke-width="3"/>
+<text x="90" y="265" class="head">PROBLEMA CENTRAL (HIPÓTESE)</text>
+<text x="90" y="310" class="body"><tspan x="90" dy="0">O agendamento pode depender de conversas</tspan><tspan x="90" dy="28">manuais no WhatsApp, dificultando a visualização</tspan><tspan x="90" dy="28">e a organização dos horários.</tspan></text>
+
+<rect x="715" y="225" width="625" height="190" rx="16" fill="#e8f2fb" stroke="#83a9cc" stroke-width="3"/>
+<text x="745" y="265" class="head">ENVOLVIDOS</text>
+<text x="745" y="310" class="body"><tspan x="745" dy="0" font-weight="700">Clientes:</tspan><tspan> procuram serviços, consultam valores</tspan><tspan x="745" dy="28">e solicitam horários.</tspan><tspan x="745" dy="34" font-weight="700">Barbeiro/gestor:</tspan><tspan> informa disponibilidade,</tspan><tspan x="745" dy="28">confirma e organiza a agenda.</tspan></text>
+
+<rect x="60" y="445" width="1280" height="115" rx="14" fill="#f0f2f5" stroke="#aab3c0" stroke-width="3"/>
+<text x="90" y="483" class="head">FLUXO ATUAL A INVESTIGAR</text>
+<text x="90" y="521" class="body">Instagram (link no perfil) → WhatsApp → cliente pergunta sobre serviço e horário → barbeiro verifica a agenda → resposta manual.</text>
+
+<rect x="60" y="590" width="625" height="225" rx="16" fill="#fff3d9" stroke="#d6b367" stroke-width="3"/>
+<text x="90" y="632" class="head">POSSÍVEIS CAUSAS / HIPÓTESES</text>
+<text x="90" y="675" class="body"><tspan x="90" dy="0">• Disponibilidade pode não ficar visível ao cliente.</tspan><tspan x="90" dy="32">• Mensagens podem se acumular em horários movimentados.</tspan><tspan x="90" dy="32">• Horários podem ser controlados manualmente.</tspan><tspan x="90" dy="32">• Alterações podem ficar dispersas nas conversas.</tspan></text>
+
+<rect x="715" y="590" width="625" height="225" rx="16" fill="#e7f4ec" stroke="#86b39a" stroke-width="3"/>
+<text x="745" y="632" class="head">POSSÍVEIS FUNCIONALIDADES</text>
+<text x="745" y="675" class="body"><tspan x="745" dy="0">• Catálogo de serviços, preços e duração.</tspan><tspan x="745" dy="32">• Seleção de data e horário disponível.</tspan><tspan x="745" dy="32">• Solicitação de agendamento.</tspan><tspan x="745" dy="32">• Painel para visualizar e organizar horários.</tspan><tspan x="745" dy="32">• Opção de cancelar ou remarcar.</tspan></text>
+
+<rect x="60" y="845" width="1280" height="95" rx="14" fill="#fff9e9" stroke="#d5bd7d" stroke-width="3"/>
+<text x="90" y="882" class="head">VALIDAÇÃO NECESSÁRIA</text>
+<text x="90" y="914" class="body">Confirmar com o barbeiro como os agendamentos são feitos e quais dificuldades realmente ocorrem.</text>
+<text x="700" y="965" text-anchor="middle" class="note">Até essa conversa, os problemas acima permanecem hipóteses.</text>
+</svg>
