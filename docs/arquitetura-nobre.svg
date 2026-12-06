@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800" role="img" aria-labelledby="t d">
+<title id="t">Arquitetura da informação — Nobre Barbearia</title><desc id="d">Sitemap das áreas de cliente e barbeiro, e fluxo de solicitação de agendamento.</desc>
+<defs><style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#243047}.title{font-size:34px;font-weight:700}.subtitle{font-size:19px;fill:#647084}.band{font-size:25px;font-weight:700;fill:white}.head{font-size:22px;font-weight:700}.subhead{font-size:19px;font-weight:700}.body{font-size:18px}.small{font-size:16px;fill:#5c6573}
+</style></defs>
+<rect width="1400" height="800" fill="#f7f8fa"/>
+<text x="700" y="58" text-anchor="middle" class="title">ARQUITETURA DA INFORMAÇÃO</text>
+<text x="700" y="92" text-anchor="middle" class="subtitle">NOBRE BARBEARIA · SITEMAP E USER FLOW</text>
+<rect x="55" y="125" width="1290" height="60" rx="14" fill="#202d47"/>
+<text x="700" y="164" text-anchor="middle" class="band">ESTRUTURA DE TELAS E FLUXO DO AGENDAMENTO</text>
+
+<rect x="55" y="220" width="620" height="500" rx="18" fill="#e8f2fb" stroke="#83a9cc" stroke-width="3"/>
+<text x="90" y="265" class="head">SITEMAP — ESTRUTURA DE TELAS</text>
+<text x="90" y="315" class="subhead">ÁREA DO CLIENTE</text>
+<text x="105" y="353" class="body"><tspan x="105" dy="0">• Página inicial / apresentação</tspan><tspan x="105" dy="34">• Serviços e preços</tspan><tspan x="105" dy="34">• Escolher serviço</tspan><tspan x="105" dy="34">• Escolher data e horário</tspan><tspan x="105" dy="34">• Dados do cliente e confirmação</tspan><tspan x="105" dy="34">• Mensagem de agendamento realizado</tspan></text>
+<line x1="90" y1="570" x2="640" y2="570" stroke="#b8cbdc" stroke-width="2"/>
+<text x="90" y="610" class="subhead">ÁREA DO BARBEIRO</text>
+<text x="105" y="648" class="body"><tspan x="105" dy="0">• Painel de agendamentos</tspan><tspan x="105" dy="30">• Agenda por dia</tspan><tspan x="105" dy="30">• Detalhes do agendamento</tspan><tspan x="105" dy="30">• Atualizar status / cancelar</tspan></text>
+
+<rect x="725" y="220" width="620" height="500" rx="18" fill="#e8f4ec" stroke="#86b39a" stroke-width="3"/>
+<text x="760" y="265" class="head">USER FLOW — AGENDAMENTO</text>
+<g class="body">
+<text x="770" y="320">1. Cliente acessa o link da barbearia.</text>
+<text x="770" y="367" fill="#688c75">↓</text>
+<text x="770" y="405">2. Visualiza serviços, preços e duração.</text>
+<text x="770" y="452" fill="#688c75">↓</text>
+<text x="770" y="490">3. Escolhe um serviço.</text>
+<text x="770" y="537" fill="#688c75">↓</text>
+<text x="770" y="575">4. Seleciona data e horário disponível.</text>
+<text x="770" y="622" fill="#688c75">↓</text>
+<text x="770" y="660">5. Informa nome e telefone e envia a solicitação.</text>
+</g>
+<rect x="760" y="680" width="550" height="1" fill="#b8d1c0"/>
+<text x="770" y="708" class="small">O barbeiro consulta a agenda e atualiza o status.</text>
+<text x="700" y="765" text-anchor="middle" class="small">Preços, durações e horários do protótipo são ilustrativos para fins acadêmicos.</text>
+</svg>
