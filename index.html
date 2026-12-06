@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17191c">
+  <meta name="description" content="Protótipo acadêmico de agendamento da Nobre Barbearia.">
+  <title>Nobre Barbearia | Agendamento</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Nobre Barbearia, início">
+      <span class="brand-mark">NB</span>
+      <span class="brand-copy"><strong>NOBRE BARBEARIA</strong><small>ESTILO · PRECISÃO · ATITUDE</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <button class="nav-button is-active" data-view="cliente" type="button">Área do cliente</button>
+      <button class="nav-button" data-view="barbeiro" type="button">Área do barbeiro</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="view-cliente" class="view is-visible">
+      <div class="hero" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow">CUIDADO EM CADA DETALHE</p>
+          <h1>SEU ESTILO,<br>SEU TEMPO.</h1>
+          <p class="hero-description">Escolha seu serviço e solicite seu próximo horário na Nobre Barbearia.</p>
+          <a class="button button-gold" href="#agendar">Agendar horário</a>
+          <p class="opening-note">Atendimento demonstrativo · terça a sábado</p>
+        </div>
+        <div class="hero-panel">
+          <span class="panel-kicker">EXPERIÊNCIA NOBRE</span>
+          <strong>Um bom corte começa com um bom agendamento.</strong>
+          <p>Consulte os serviços, escolha uma data e envie sua solicitação em poucos passos.</p>
+          <div class="hero-line"></div>
+          <span class="hero-tag">SIMPLICIDADE · ORGANIZAÇÃO · ESTILO</span>
+        </div>
+      </div>
+
+      <section class="section-block" aria-labelledby="services-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">NOSSO CUIDADO</p><h2 id="services-title">Serviços em destaque</h2></div>
+          <span class="demo-label">Valores ilustrativos para apresentação</span>
+        </div>
+        <div id="service-list" class="service-grid"></div>
+      </section>
+
+      <section id="agendar" class="booking-section">
+        <div class="booking-intro">
+          <p class="eyebrow">RESERVE SEU MOMENTO</p>
+          <h2>Solicite seu horário</h2>
+          <p>Preencha os dados abaixo para registrar uma solicitação demonstrativa.</p>
+        </div>
+        <form id="booking-form" class="booking-form">
+          <label class="field"><span>Serviço</span><select id="service" name="service" required></select></label>
+          <div class="field-row">
+            <label class="field"><span>Data</span><input id="date" name="date" type="date" required></label>
+            <label class="field"><span>Horário</span>
+              <select id="time" name="time" required>
+                <option value="">Selecione um horário</option>
+                <option>09:00</option><option>09:30</option><option>10:00</option><option>10:30</option>
+                <option>11:00</option><option>11:30</option><option>14:00</option><option>14:30</option>
+                <option>15:00</option><option>15:30</option><option>16:00</option><option>16:30</option>
+                <option>17:00</option><option>17:30</option><option>18:00</option><option>18:30</option>
+              </select>
+            </label>
+          </div>
+          <div class="field-row">
+            <label class="field"><span>Nome completo</span><input id="client-name" name="clientName" type="text" maxlength="80" placeholder="Digite seu nome" required></label>
+            <label class="field"><span>WhatsApp</span><input id="client-phone" name="clientPhone" type="tel" maxlength="20" placeholder="(00) 00000-0000" required></label>
+          </div>
+          <button class="button button-gold submit-button" type="submit">Solicitar agendamento</button>
+          <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+          <p class="form-note">Protótipo acadêmico: o envio é apenas demonstrativo e não confirma um atendimento real.</p>
+        </form>
+      </section>
+    </section>
+
+    <section id="view-barbeiro" class="view" hidden>
+      <div class="dashboard-heading">
+        <div><p class="eyebrow">GESTÃO DA BARBEARIA</p><h1>Painel do barbeiro</h1><p class="muted">Visualização demonstrativa das solicitações de horário.</p></div>
+        <span class="status-pill">MODO DEMONSTRAÇÃO</span>
+      </div>
+      <div class="stats-grid">
+        <article class="stat-card"><span>Agendamentos</span><strong id="stat-total">0</strong></article>
+        <article class="stat-card"><span>Pendentes</span><strong id="stat-pending">0</strong></article>
+        <article class="stat-card"><span>Confirmados</span><strong id="stat-confirmed">0</strong></article>
+        <article class="stat-card"><span>Cancelados</span><strong id="stat-cancelled">0</strong></article>
+      </div>
+      <section class="schedule-card">
+        <div class="section-heading">
+          <div><p class="eyebrow">ACOMPANHAMENTO</p><h2>Solicitações recebidas</h2></div>
+          <span class="demo-label">Dados fictícios</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Data e hora</th><th>Cliente</th><th>Serviço</th><th>Status</th><th>Ação</th></tr></thead>
+            <tbody id="booking-rows"></tbody>
+          </table>
+        </div>
+        <p class="form-note">As alterações de status acontecem somente nesta página e não são salvas em banco de dados.</p>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>NOBRE BARBEARIA</span><span>Protótipo acadêmico · preços e dados ilustrativos</span></footer>
+</body>
+</html>
