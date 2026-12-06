@@ -32,10 +32,20 @@ Não é necessário instalar Node.js, dependências ou frameworks para executar 
 
 > **Importante:** esta versão usa dados fictícios armazenados apenas na memória do navegador. Não há banco de dados, login real, integração com WhatsApp ou confirmação de atendimento real. Os valores e horários são ilustrativos.
 
-## Ideação e arquitetura
+## Ideação — IdeaMap
 
-- [IdeaMap, Sitemap e User Flow no Miro](https://miro.com/app/board/uXjVEGYs_UE=/)
-- [Design das telas no Figma](https://www.figma.com/design/SSviFW2zn0edxJveTSOsAm)
+O mapa mental registra a hipótese do problema, os envolvidos, o fluxo atual, possíveis causas, funcionalidades e a necessidade de validação com o barbeiro.
+
+![IdeaMap da Nobre Barbearia](docs/ideamap-nobre.svg)
+
+## Arquitetura da informação — Sitemap e User Flow
+
+O Sitemap organiza as áreas do cliente e do barbeiro. O User Flow representa o caminho de solicitação de agendamento.
+
+![Sitemap e User Flow da Nobre Barbearia](docs/arquitetura-nobre.svg)
+
+- [Abrir o quadro completo no Miro](https://miro.com/app/board/uXjVEGYs_UE=/)
+- [Abrir o design das telas no Figma](https://www.figma.com/design/SSviFW2zn0edxJveTSOsAm)
 
 ## Aplicação publicada no Base44
 
