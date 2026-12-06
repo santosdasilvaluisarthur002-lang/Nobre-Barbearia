@@ -1,96 +1,64 @@
-# Nobre Barbearia — Webserviço de Agendamento
+# Nobre Barbearia — Protótipo de Agendamento
 
-Projeto avaliativo da disciplina **UX | UI Design**, do curso **Sistemas para Internet — 2º período (UNI-CET)**.
+Projeto acadêmico de UX/UI para uma aplicação web simples de agendamento de serviços de barbearia.
 
-A proposta é um protótipo de aplicação web para organizar solicitações de agendamento de uma barbearia. O cliente consulta serviços e solicita um horário; o barbeiro acompanha e organiza os agendamentos em um painel.
+## A proposta
 
-> **Observação acadêmica:** demora nas respostas, conflitos de horários e dificuldade de organização pelo WhatsApp são hipóteses usadas para orientar a proposta, não problemas confirmados pelo estabelecimento. Preços, durações e horários são simulados para a apresentação.
+O cenário estudado considera clientes que chegam ao WhatsApp por um link divulgado em uma plataforma como o Instagram. A troca de mensagens para consultar serviços e horários pode gerar demora, confusão de horários ou dificuldade de organização. Esses pontos são **hipóteses a confirmar com o barbeiro**, não fatos já validados.
 
-## 1. A dor e a proposta
+A proposta é apresentar um catálogo de serviços, um formulário de solicitação de horário e um painel demonstrativo para o barbeiro acompanhar as solicitações.
 
-O cenário considerado é o de clientes que encontram a barbearia em uma plataforma como o Instagram e seguem por um link até o WhatsApp para solicitar um horário. Nesse fluxo, pode ser necessário trocar mensagens para consultar serviços e disponibilidade.
+## Como abrir
 
-A proposta da Nobre Barbearia é oferecer uma página com catálogo de serviços e solicitação de agendamento, além de uma área administrativa para o barbeiro visualizar e organizar os pedidos.
+1. Baixe ou clone este repositório.
+2. Abra a pasta do projeto.
+3. Dê dois cliques em `index.html` para abrir no navegador.
 
-## 2. Ideação — IdeaMap
+Não é necessário instalar Node.js, dependências ou frameworks para executar esta versão demonstrativa.
 
-O IdeaMap organiza problema central, envolvidos, fluxo atual, possíveis causas e funcionalidades propostas. As dificuldades levantadas permanecem como hipóteses a validar.
+## Tecnologias
 
-![IdeaMap da Nobre Barbearia](docs/ideamap-nobre.png)
+- HTML5 — estrutura da página e formulários.
+- CSS3 — aparência visual e adaptação para celular.
+- JavaScript puro — navegação, envio demonstrativo e atualização dos status no painel.
 
-## 3. Mapeamento de requisitos
+## Funcionalidades demonstrativas
 
-### 3.1 Requisitos funcionais (RF)
+- Catálogo de serviços e valores ilustrativos.
+- Formulário com serviço, data, horário, nome e WhatsApp.
+- Mensagem de retorno ao registrar uma solicitação.
+- Painel do barbeiro com contadores e lista de solicitações.
+- Alteração demonstrativa do status dos agendamentos.
 
-- **RF01:** Permitir que o cliente visualize os serviços disponíveis.
-- **RF02:** Exibir nome, preço e duração estimada de cada serviço.
-- **RF03:** Permitir que o cliente selecione o serviço desejado.
-- **RF04:** Permitir que o cliente escolha uma data para o agendamento.
-- **RF05:** Exibir os horários disponíveis para a data selecionada.
-- **RF06:** Permitir que o cliente informe nome e número de WhatsApp.
-- **RF07:** Permitir que o cliente solicite um agendamento e receba retorno visual.
-- **RF08:** Permitir que o barbeiro visualize os agendamentos recebidos.
-- **RF09:** Permitir que o barbeiro atualize o status ou cancele agendamentos.
-- **RF10:** Apresentar os agendamentos em um painel administrativo.
+> **Importante:** esta versão usa dados fictícios armazenados apenas na memória do navegador. Não há banco de dados, login real, integração com WhatsApp ou confirmação de atendimento real. Os valores e horários são ilustrativos.
 
-### 3.2 Requisitos não funcionais (RNF)
+## Ideação e arquitetura
 
-- **RNF01:** A interface deve se adaptar a celulares, tablets e computadores.
-- **RNF02:** A linguagem deve ser simples e adequada ao contexto de uma barbearia.
-- **RNF03:** Cores, botões, menus e tipografia devem manter consistência visual.
-- **RNF04:** A aplicação deve apresentar feedback visual durante as ações.
-- **RNF05:** Os campos obrigatórios devem ser validados antes do envio.
-- **RNF06:** O painel administrativo deve ter acesso restrito a usuários autorizados.
-- **RNF07:** Textos e elementos devem buscar contraste e legibilidade adequados.
-- **RNF08:** A navegação deve ser simples e permitir retornar às etapas anteriores.
+- [IdeaMap, Sitemap e User Flow no Miro](https://miro.com/app/board/uXjVEGYs_UE=/)
+- [Design das telas no Figma](https://www.figma.com/design/SSviFW2zn0edxJveTSOsAm)
 
-## 4. Arquitetura da informação
+## Aplicação publicada no Base44
 
-- **Sitemap:** apresenta as páginas da área do cliente e do barbeiro.
-- **User Flow:** descreve o caminho do cliente desde o acesso até a solicitação do agendamento.
+A versão online criada anteriormente pelo Base44 continua disponível em:
 
-![Sitemap e User Flow da Nobre Barbearia](docs/arquitetura-nobre.png)
+https://nobre-barbearia-a96155b5.base44.app
 
-**Materiais:**
-- [Quadro do Miro — IdeaMap, Sitemap e User Flow](https://miro.com/app/board/uXjVEGYs_UE=/)
-- [Arquivo de Design no Figma](https://www.figma.com/design/SSviFW2zn0edxJveTSOsAm)
+Ela é uma versão separada criada pela plataforma. O código deste repositório é a versão simplificada em HTML, CSS e JavaScript puro.
 
-## 5. Aplicação online
+## Heurísticas de Nielsen consideradas
 
-- **Aplicação publicada no Base44:** https://nobre-barbearia-a96155b5.base44.app
-- **Editor Base44:** https://app.base44.com/apps/6b15b0ba746d3b77a96155b5/editor/preview
+1. **Visibilidade do status do sistema:** mensagem após a solicitação e status na agenda.
+2. **Correspondência com o mundo real:** termos familiares ao contexto da barbearia.
+3. **Controle e liberdade do usuário:** navegação entre a área do cliente e a área do barbeiro.
+4. **Consistência e padrões:** cores, botões e componentes visuais consistentes.
+5. **Prevenção de erros:** campos obrigatórios e validação de data.
+6. **Reconhecimento em vez de memorização:** preços, serviços e etapas ficam visíveis.
+7. **Flexibilidade e eficiência:** fluxo curto para solicitar um horário.
+8. **Estética e design minimalista:** foco nas informações necessárias.
+9. **Ajuda para reconhecer e recuperar erros:** mensagens claras no formulário.
+10. **Ajuda e documentação:** rótulos objetivos e orientações nos campos.
 
-## 6. Heurísticas de usabilidade de Jakob Nielsen
-
-As decisões de interface foram relacionadas às dez heurísticas:
-
-1. **Visibilidade do status do sistema:** indicar retorno da solicitação e o status dos pedidos.
-2. **Correspondência com o mundo real:** usar termos conhecidos, como serviço, horário, cliente e barbeiro.
-3. **Controle e liberdade:** oferecer meios de voltar no fluxo e atualizar ou cancelar pedidos.
-4. **Consistência e padrões:** manter padrões de cores, botões, tipografia e organização.
-5. **Prevenção de erros:** validar informações obrigatórias e apresentar opções de horários.
-6. **Reconhecimento em vez de memorização:** manter serviços, preços e etapas visíveis.
-7. **Flexibilidade e eficiência:** organizar a solicitação em etapas diretas.
-8. **Estética e design minimalista:** destacar as informações necessárias à tarefa.
-9. **Reconhecer, diagnosticar e recuperar erros:** apresentar mensagens claras para correção.
-10. **Ajuda e documentação:** usar rótulos e orientações nos campos.
-
-## 7. Tecnologias e ferramentas
-
-- **Base44:** criação e publicação da aplicação.
-- **React / TanStack Start:** estrutura da aplicação.
-- **JavaScript (JSX):** lógica e interface.
-- **Tailwind CSS:** estilização.
-- **Miro:** IdeaMap, Sitemap e User Flow.
-- **Figma:** organização visual das telas.
-
-> O código gerado pelo Base44 utiliza React/TanStack Start e Tailwind CSS; não é um projeto composto somente por três arquivos estáticos (index.html, style.css e script.js).
-
-## 8. Dados ilustrativos
-
-Os preços, durações e horários apresentados na aplicação são simulados para fins acadêmicos.
-
-## 9. Identificação acadêmica
+## Identificação acadêmica
 
 - **Instituição:** Centro Universitário Tecnológico de Teresina (UNI-CET)
 - **Curso:** Sistemas para Internet — 2º período
