@@ -25,12 +25,30 @@ Não é necessário instalar Node.js, dependências ou frameworks para executar 
 ## Funcionalidades demonstrativas
 
 - Catálogo de serviços e valores ilustrativos.
+- Galeria com seis referências visuais de cortes e barba.
+- Botões para escolher uma referência e levar o cliente ao formulário com o serviço correspondente selecionado.
 - Formulário com serviço, data, horário, nome e WhatsApp.
 - Mensagem de retorno ao registrar uma solicitação.
 - Painel do barbeiro com contadores e lista de solicitações.
 - Alteração demonstrativa do status dos agendamentos.
 
 > **Importante:** esta versão usa dados fictícios armazenados apenas na memória do navegador. Não há banco de dados, login real, integração com WhatsApp ou confirmação de atendimento real. Os valores e horários são ilustrativos.
+
+## Galeria de inspirações de cortes
+
+A versão demonstrativa também apresenta referências visuais para ajudar o cliente a explicar o estilo desejado. Ao clicar em **Usar como referência**, o serviço correspondente é selecionado no formulário de agendamento.
+
+| Corte tradicional | Corte degradê | Barba alinhada |
+|:---:|:---:|:---:|
+| <img src="https://media.base44.com/images/public/6b15b0ba746d3b77a96155b5/136fb795abdb280861878dff7b58547f_corte-tradicional.jpg" alt="Referência de corte tradicional" width="220"> | <img src="https://media.base44.com/images/public/6b15b0ba746d3b77a96155b5/b2fed3ad5d348d9323ac3031af10dd77_corte-degrade.jpg" alt="Referência de corte degradê" width="220"> | <img src="https://media.base44.com/images/public/6b15b0ba746d3b77a96155b5/1b1b72ffd50df4036d1fdba8d5e0d029_referencia-barba.jpg" alt="Referência de barba alinhada" width="220"> |
+| Corte clássico e alinhado | Laterais com transição suave | Contorno definido |
+
+| Corte cacheado | Degradê com desenho | Corte + barba |
+|:---:|:---:|:---:|
+| <img src="https://media.base44.com/images/public/6b15b0ba746d3b77a96155b5/9dce31ad630da3a08894c193430302ba_corte-cacheado.jpg" alt="Referência de corte cacheado" width="220"> | <img src="https://media.base44.com/images/public/6b15b0ba746d3b77a96155b5/ca4e5b24fca618d4a9dbab56ca574649_corte-desenho.jpg" alt="Referência de degradê com desenho" width="220"> | <img src="https://media.base44.com/images/public/6b15b0ba746d3b77a96155b5/c7fbacaf761be1934ae1a72550cde57f_corte-com-barba.jpg" alt="Referência de corte com barba" width="220"> |
+| Textura e volume no topo | Detalhe marcado na lateral | Visual completo |
+
+> As imagens são ilustrativas e estão hospedadas na biblioteca pública de mídia do projeto Base44, sendo carregadas também pela versão HTML/CSS/JavaScript deste repositório. O resultado real depende das características do cabelo e da avaliação do barbeiro.
 
 ## Ideação — IdeaMap
 
@@ -53,7 +71,7 @@ A versão online criada anteriormente pelo Base44 continua disponível em:
 
 https://nobre-barbearia-a96155b5.base44.app
 
-Ela é uma versão separada criada pela plataforma. O código deste repositório é a versão simplificada em HTML, CSS e JavaScript puro.
+Ela é uma versão separada criada pela plataforma e também exibe a galeria de inspirações. O código deste repositório é a versão simplificada em HTML, CSS e JavaScript puro, agora atualizada para apresentar as mesmas referências visuais e permitir selecionar um serviço a partir delas.
 
 ## Heurísticas de Nielsen consideradas
 
