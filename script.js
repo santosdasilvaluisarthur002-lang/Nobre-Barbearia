@@ -125,3 +125,15 @@ const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000)
 dateInput.min = localToday;
 renderServices();
 renderDashboard();
+
+document.querySelectorAll("[data-select-service]").forEach(button => {
+  button.addEventListener("click", () => {
+    serviceSelect.value = button.dataset.selectService;
+    const selected = services.find(item => item.id === serviceSelect.value);
+    if (selected) {
+      showFeedback(`${selected.name} selecionado. Complete os dados para solicitar seu horário.`);
+      document.querySelector("#agendar").scrollIntoView({ behavior: "smooth", block: "start" });
+      serviceSelect.focus({ preventScroll: true });
+    }
+  });
+});
